@@ -1,0 +1,6 @@
+{
+  "name": "banka",
+  "type": "desktop",
+  "main": "app.js",
+  "dependencies": {}
+}
